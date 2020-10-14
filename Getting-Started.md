@@ -1,0 +1,3 @@
+# Guide to setup Lectio Scraper library.
+
+First and foremost you need to install the package via [PyPI](https://pypi.org/) or clone the repository, from our [releases](https://github.com/fredrikj31/LectioScraper/releases) tab. Then make sure you have the required packages installed in your Python environment. _pst_ _pst_ You can read about the required libraries on our [README.md](https://github.com/fredrikj31/LectioScraper/blob/master/README.md)
